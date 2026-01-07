@@ -1,0 +1,7 @@
+wget
+numpy<2
+pandas
+seaborn
+scikit-learn
+tensorflow==2.14.*
+tensorflow-addons==0.22.0
